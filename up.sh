@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 msg="$(date +'%Y-%m-%d') HTML更新"
 
 git add .
